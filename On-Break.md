@@ -14,6 +14,6 @@
 
 • Exemple : 
 
-``on break:``
-``    if event-block is a diamond ore:``
-``        broadcast "&b%player% &aa trouvé du diamant !"``
+`on break:`
+`    if event-block is a diamond ore:`
+`        broadcast "&b%player% &aa trouvé du diamant !"`
