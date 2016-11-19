@@ -8,13 +8,13 @@
 
 • Expressions récupérées : 
 
-  - <code>event-block</code> : Bloc qui a été cassé !
-  - <code>event-location</code> : Location où le bloc a été cassé !
-  - <code>event-world</code> : Monde où le bloc a été cassé !
+  - `event-block` : Bloc qui a été cassé !
+  - `event-location` : Location où le bloc a été cassé !
+  - `event-world` : Monde où le bloc a été cassé !
 
 • Exemple : 
 
-```java
+```
 on break:
     if event-block is a diamond ore:
         broadcast "&b%player% &aa trouvé du diamant !"
